@@ -22,6 +22,8 @@ my-python-dsa/
 │   ├── dp/
 │   └── strings/
 ├── mock-interviews/       🏆 Timed sets, FAANG-style problems
+├── 09_system-design/      🏗️ System design through DSA lens
+│   └── 01_system_design_for_dsa.md   LRU cache, consistent hashing, Trie autocomplete, rate limiters, Snowflake ID
 ├── utils/                 🔧 Helpers, templates, debugging tools
 └── README.md
 ```
@@ -69,6 +71,14 @@ my-python-dsa/
 - Mock interviews (timed)
 - FAANG-style problem sets
 - System design basics
+
+### Phase 8 — System Design via DSA (Week 13)
+- How data structures power real systems
+- LRU Cache → Redis eviction, browser history
+- Consistent Hashing → distributed caches, load balancers
+- Trie → autocomplete, spell checkers, IP routing
+- Rate Limiters → token bucket, sliding window
+- Snowflake ID → distributed unique ID generation
 
 ---
 
@@ -137,7 +147,8 @@ my-python-dsa/
 | Interview Readiness | 9/10 | FAANG-style problems + mock interviews |
 | Code Quality | 9.5/10 | Type hints, docstrings, test cases |
 | Pattern Coverage | 9/10 | All major interview patterns |
-| **Overall** | **9.2/10** | |
+| System Design (DSA-linked) | 9/10 | LRU, consistent hashing, Trie, rate limiters |
+| **Overall** | **9.3/10** | |
 
 ---
 
